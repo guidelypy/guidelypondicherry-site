@@ -1,0 +1,3 @@
+# Google Ads final URL used by GPY_SEARCH_BANK -> landing page (query string incl. gclid is kept)
+/bank-coaching/*   /   301
+/bank-coaching     /   301

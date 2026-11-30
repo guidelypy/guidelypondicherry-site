@@ -26,6 +26,7 @@ window.GP = {
   GA4_ID: 'G-ZF6L5EZHW1', // Google Analytics 4 measurement ID
   META_PIXEL_ID: '1174021987976077', // Meta dataset "Guidely_leads"
   GTM_ID: '',             // Google Tag Manager container ID, e.g. GTM-ABC1234
+  ADS_ID: 'AW-18224758136', // Google Ads tag (conversions: lead form, call, WhatsApp)
   CALL: '+918903681196',
   WHATSAPP: '918903681124',
   MOCK_URL: 'https://guidely.in/live-test',
@@ -35,6 +36,7 @@ window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 if (GP.GA4_ID) {
   gtag('js', new Date()); gtag('config', GP.GA4_ID);
+  if (GP.ADS_ID) gtag('config', GP.ADS_ID, { allow_enhanced_conversions: true });
   (function(){var j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtag/js?id='+GP.GA4_ID;document.head.appendChild(j);})();
 }
 if (GP.META_PIXEL_ID) {
